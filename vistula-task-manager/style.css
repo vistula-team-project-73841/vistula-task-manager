@@ -1,0 +1,183 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 10px;
+}
+
+header p {
+    margin: 0;
+    color: #cbd5e1;
+}
+
+.form-section,
+.tasks-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #2563eb;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#task-submit {
+    background-color: #2563eb;
+}
+
+#cancel-edit {
+    background-color: #64748b;
+}
+
+.task-item {
+    border: 1px solid #e2e8f0;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.task-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 0 8px;
+}
+
+.task-description {
+    color: #64748b;
+    white-space: pre-wrap;
+}
+
+.task-status {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.completed {
+    border-left: 5px solid #16a34a;
+}
+
+.incomplete {
+    border-left: 5px solid #f59e0b;
+}
+
+.edit-task {
+    background-color: #2563eb;
+}
+
+.delete-task {
+    background-color: #dc2626;
+}
+
+.toggle-task {
+    background-color: #16a34a;
+}
+
+.task-item button {
+    margin-right: 6px;
+    margin-top: 6px;
+}
+
+#status-message {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.success {
+    color: #15803d;
+}
+
+.error {
+    color: #dc2626;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+}
+
+footer a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .form-section,
+    .tasks-section {
+        padding: 15px;
+    }
+
+    .task-item button {
+        margin-bottom: 5px;
+    }
+}
