@@ -49,17 +49,21 @@ and managed through the Supabase REST API.
 Repository:
 https://github.com/vistula-team-project-73841/vistula-task-manager
 
-Live Application (planned):
+Live Application:
 https://vistula-team-project-73841.github.io/vistula-task-manager/
 
 ## Team Collaboration
 
-Team contribution will be completed through GitHub
+Team collaboration was completed through GitHub
 Pull Requests.
 
-- Incoming Pull Request: Pending
-- Outgoing Pull Request: Pending
+- Partner Student ID: 74149
+- Incoming Pull Request:
+  https://github.com/vistula-team-project-73841/vistula-task-manager/pull/1
 
+- Outgoing Pull Request:
+  https://github.com/vistula-team-project-74149/vistula-task-manager/pull/1
+  
 ## Running Locally
 
 Start a local HTTP server:
